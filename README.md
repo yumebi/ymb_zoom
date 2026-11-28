@@ -42,7 +42,7 @@ dotnet test
 
 ## 技術スタック
 
-- **言語/フレームワーク**: C# / .NET 10 (`net10.0-windows`) + WPF
+- **言語/フレームワーク**: C# / .NET 11 (`net11.0-windows`) + WPF
 - **ズーム描画**: Magnification API(`magnification.dll`)をP/Invokeし、ネイティブ"Magnifier"コントロールを
   `HwndHost`でWPFにホスト。DWM合成のため低遅延・低CPU。カラー行列(`MagSetColorEffect`)でコントラスト/
   反転/グレースケール/色弱対応フィルタを実現。

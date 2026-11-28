@@ -2,7 +2,7 @@
 #define MyAppVersion "1.1.4"
 #define MyAppPublisher "yumebi"
 #define MyAppExeName "YmbZoom.exe"
-#define PublishDir "..\YmbZoom\bin\Release\net10.0-windows\win-x64\publish"
+#define PublishDir "..\YmbZoom\bin\Release\net11.0-windows\win-x64\publish"
 
 [Setup]
 AppId={{EE396B92-7BD3-4E6F-BC4D-BA9D5D546E92}
